@@ -1,0 +1,6 @@
+{
+  "hooks": {
+    "PostToolUseFailure": [{"hooks": [{"type": "command", "command": "node \"$HOME/.claude/hooks/repeat-fail.js\""}]}],
+    "PostToolUse": [{"hooks": [{"type": "command", "command": "node \"$HOME/.claude/hooks/repeat-fail.js\""}]}]
+  }
+}
